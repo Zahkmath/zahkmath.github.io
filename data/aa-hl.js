@@ -122,7 +122,7 @@ MATERIALS["aa-hl"] = {
   },
 
   "1.10": {   // Counting principles, permutations and combinations; extended binomial theorem  (AHL)
-    notes: "",
+    notes: "files/aa-hl/1.10-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
