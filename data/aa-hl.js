@@ -125,7 +125,7 @@ MATERIALS["aa-hl"] = {
     notes: "files/aa-hl/1.10-notes.pdf",
     worksheet: "files/aa-hl/1.10_practice_worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/1.10-exam-practice.pdf",
     examSolutions: "",
     video: "",
     extra: []
@@ -173,9 +173,9 @@ MATERIALS["aa-hl"] = {
 
   "1.15": {   // Proof by induction, contradiction and counterexample  (AHL)
     notes: "files/aa-hl/1.15-notes.pdf",
-    worksheet: "",
+    worksheet: "files/aa-hl/1.15-practice-worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/1.15-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
