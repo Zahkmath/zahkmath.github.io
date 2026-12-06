@@ -578,7 +578,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.14": {   // Linear transformations and combinations of random variables; unbiased estimates  (AHL)
-    notes: "",
+    notes: "files/ai-hl/4.14-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
