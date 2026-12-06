@@ -125,7 +125,7 @@ MATERIALS["aa-hl"] = {
     notes: "files/aa-hl/1.10-notes.pdf",
     worksheet: "files/aa-hl/1.10_practice_worksheet.pdf",
     worksheetSolutions: "",
-    exam: "files/aa-hl/1.10-exam-practice.pdf",
+    exam: "files/aa-hl/1.10-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
