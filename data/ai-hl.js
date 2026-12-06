@@ -488,7 +488,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.5": {   // Probability concepts and expected number of occurrences
-    notes: "",
+    notes: "files/ai-hl/4.5-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
@@ -498,7 +498,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.6": {   // Venn diagrams, tree diagrams, combined and conditional probability
-    notes: "",
+    notes: "files/ai-hl/4.6-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
@@ -508,7 +508,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.7": {   // Discrete random variables and expected value
-    notes: "",
+    notes: "files/ai-hl/4.7-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
