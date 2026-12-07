@@ -73,9 +73,9 @@ MATERIALS["aa-hl"] = {
 
   "1.5": {   // Laws of exponents (integer exponents) and introduction to logarithms
     notes: "files/aa-hl/1.5-notes.pdf",
-    worksheet: "",
+    worksheet: "files/aa-hl/1.5-practice-worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/1.5-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
@@ -93,9 +93,9 @@ MATERIALS["aa-hl"] = {
 
   "1.7": {   // Laws of exponents (rational exponents) and laws of logarithms
     notes: "files/aa-hl/1.7-notes.pdf",
-    worksheet: "",
+    worksheet: "files/aa-hl/1.7-practice-worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/1.7-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
