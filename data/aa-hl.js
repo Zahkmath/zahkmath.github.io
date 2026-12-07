@@ -82,7 +82,7 @@ MATERIALS["aa-hl"] = {
   },
 
   "1.6": {   // Simple deductive proof
-    notes: "",
+    notes: "files/aa-hl/1.6-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
