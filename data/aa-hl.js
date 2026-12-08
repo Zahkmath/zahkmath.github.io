@@ -194,7 +194,7 @@ MATERIALS["aa-hl"] = {
   /* ---------- Topic 2: Functions ---------- */
 
   "2.1": {   // Equations of a straight line
-    notes: "",
+    notes: "files/aa-hl/2.1-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
@@ -244,7 +244,7 @@ MATERIALS["aa-hl"] = {
   },
 
   "2.6": {   // The quadratic function
-    notes: "",
+    notes: "files/aa-hl/2.6-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
@@ -254,7 +254,7 @@ MATERIALS["aa-hl"] = {
   },
 
   "2.7": {   // Quadratic equations and inequalities; the discriminant
-    notes: "",
+    notes: "files/aa-hl/2.7-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
