@@ -548,7 +548,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.11": {   // Hypothesis testing: χ² tests and the t-test
-    notes: "",
+    notes: "files/ai-hl/4.11-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
