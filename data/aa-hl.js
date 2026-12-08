@@ -275,9 +275,9 @@ MATERIALS["aa-hl"] = {
 
   "2.9": {   // Exponential and logarithmic functions
     notes: "files/aa-hl/2.9-notes.pdf",
-    worksheet: "",
+    worksheet: "files/aa-hl/2.9-practice-worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.9-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
