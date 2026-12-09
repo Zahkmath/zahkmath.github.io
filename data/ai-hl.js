@@ -448,7 +448,7 @@ MATERIALS["ai-hl"] = {
   /* ---------- Topic 4: Statistics and Probability ---------- */
 
   "4.1": {   // Population, sampling and types of data
-    notes: "",
+    notes: "files/ai-hl/4.1-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
@@ -458,7 +458,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.2": {   // Presentation of data: histograms, cumulative frequency, box plots
-    notes: "",
+    notes: "files/ai-hl/4.2-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
@@ -468,7 +468,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.3": {   // Measures of central tendency and dispersion
-    notes: "",
+    notes: "files/ai-hl/4.3-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
@@ -478,7 +478,7 @@ MATERIALS["ai-hl"] = {
   },
 
   "4.4": {   // Linear correlation and the regression line of y on x
-    notes: "",
+    notes: "files/ai-hl/4.4-notes.pdf",
     worksheet: "",
     worksheetSolutions: "",
     exam: "",
