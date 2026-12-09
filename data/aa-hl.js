@@ -204,8 +204,8 @@ MATERIALS["aa-hl"] = {
   },
 
   "2.2": {   // Functions: domain, range, graph and inverse
-    notes: "files/aa-hl/2.2-practice-worksheet.pdf",
-    worksheet: "",
+    notes: "",
+    worksheet: "files/aa-hl/2.2-practice-worksheet.pdf",
     worksheetSolutions: "",
     exam: "files/aa-hl/2.2-exam-worksheet.pdf",
     examSolutions: "",
@@ -214,8 +214,8 @@ MATERIALS["aa-hl"] = {
   },
 
   "2.3": {   // The graph of a function
-    notes: "files/aa-hl/2.3-practice-worksheet.pdf",
-    worksheet: "",
+    notes: "",
+    worksheet: "files/aa-hl/2.3-practice-worksheet.pdf",
     worksheetSolutions: "",
     exam: "files/aa-hl/2.3-exam-worksheet.pdf",
     examSolutions: "",
@@ -224,8 +224,8 @@ MATERIALS["aa-hl"] = {
   },
 
   "2.4": {   // Key features of graphs and intersections
-    notes: "files/aa-hl/2.4-practice-worksheet.pdf",
-    worksheet: "",
+    notes: "",
+    worksheet: "files/aa-hl/2.4-practice-worksheet.pdf",
     worksheetSolutions: "",
     exam: "files/aa-hl/2.4-exam-worksheet.pdf",
     examSolutions: "",
@@ -234,8 +234,8 @@ MATERIALS["aa-hl"] = {
   },
 
   "2.5": {   // Composite and inverse functions
-    notes: "files/aa-hl/2.5-practice-worksheet.pdf",
-    worksheet: "",
+    notes: "",
+    worksheet: "files/aa-hl/2.5-practice-worksheet.pdf",
     worksheetSolutions: "",
     exam: "files/aa-hl/2.5-exam-worksheet.pdf",
     examSolutions: "",
