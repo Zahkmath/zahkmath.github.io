@@ -195,9 +195,9 @@ MATERIALS["aa-hl"] = {
 
   "2.1": {   // Equations of a straight line
     notes: "files/aa-hl/2.1-notes.pdf",
-    worksheet: "",
+    worksheet: "files/aa-hl/2.1-practice-worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.1-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
@@ -245,9 +245,9 @@ MATERIALS["aa-hl"] = {
 
   "2.6": {   // The quadratic function
     notes: "files/aa-hl/2.6-notes.pdf",
-    worksheet: "",
+    worksheet: "files/aa-hl/2.6-practice-worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.6-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
@@ -255,9 +255,9 @@ MATERIALS["aa-hl"] = {
 
   "2.7": {   // Quadratic equations and inequalities; the discriminant
     notes: "files/aa-hl/2.7-notes.pdf",
-    worksheet: "",
+    worksheet: "files/aa-hl/2.7-practice-worksheet.pdf",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.7-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
