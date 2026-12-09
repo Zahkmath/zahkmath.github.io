@@ -6,7 +6,7 @@
 
 const SETTINGS = {
   siteName: "ZahkMath",
-  email: "your.email@example.com",               // ← your contact email
+  email: "zahkmath@outlook.com",               // ← your contact email
   youtubeChannel: "https://www.youtube.com/",     // ← your channel link
   year: new Date().getFullYear()
 };
@@ -51,8 +51,8 @@ function buildHeader() {
     ["course.html?c=ai-sl", "SL AI", course === "ai-sl"],
     ["videos.html", "Videos", page === "videos"],
     ["interactive.html", "Interactive Notes", page === "interactive"],
-    ["shop.html", "Shop", page === "shop"],
-    ["about.html", "About me", page === "about"]
+   // ["shop.html", "Shop", page === "shop"],
+   // ["about.html", "About me", page === "about"]
   ];
   const header = document.createElement("header");
   header.className = "site-header";
