@@ -204,40 +204,40 @@ MATERIALS["aa-hl"] = {
   },
 
   "2.2": {   // Functions: domain, range, graph and inverse
-    notes: "",
+    notes: "files/aa-hl/2.2-practice-worksheet.pdf",
     worksheet: "",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.2-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
   },
 
   "2.3": {   // The graph of a function
-    notes: "",
+    notes: "files/aa-hl/2.3-practice-worksheet.pdf",
     worksheet: "",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.3-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
   },
 
   "2.4": {   // Key features of graphs and intersections
-    notes: "",
+    notes: "files/aa-hl/2.4-practice-worksheet.pdf",
     worksheet: "",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.4-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
   },
 
   "2.5": {   // Composite and inverse functions
-    notes: "",
+    notes: "files/aa-hl/2.5-practice-worksheet.pdf",
     worksheet: "",
     worksheetSolutions: "",
-    exam: "",
+    exam: "files/aa-hl/2.5-exam-worksheet.pdf",
     examSolutions: "",
     video: "",
     extra: []
